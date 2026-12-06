@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'http://localhost:5000/api' });
+const API = axios.create({ baseURL: 'http://localhost:5010/api' });
 
 // Add JWT token from sessionStorage (isolated per window/tab) or localStorage
 API.interceptors.request.use((config) => {

@@ -373,7 +373,7 @@ cd ..
 
 Verify that `backend/.env` exists and contains:
 ```env
-PORT=5000
+PORT=5010
 MONGO_URI=mongodb://localhost:27017/lifelink
 JWT_SECRET=lifelink_super_secret_jwt_key_2026
 ```
@@ -397,7 +397,7 @@ npm run dev
 
 Or start them individually in separate terminal windows:
 ```powershell
-# Terminal 1 - Backend API (Port 5000):
+# Terminal 1 - Backend API (Port 5010):
 npm run server
 
 # Terminal 2 - React Frontend (Port 5173 / 3000):

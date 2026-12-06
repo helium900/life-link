@@ -2,7 +2,7 @@ const { spawn } = require('child_process');
 
 console.log('==================================================');
 console.log('  🏥 STARTING LIFELINK FULL-STACK PLATFORM');
-console.log('  • Backend API:  http://localhost:5000');
+console.log('  • Backend API:  http://localhost:5010');
 console.log('  • React Client: http://localhost:5173');
 console.log('==================================================\n');
 

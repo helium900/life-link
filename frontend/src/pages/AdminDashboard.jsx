@@ -27,6 +27,7 @@ const AdminDashboard = () => {
 
   useEffect(() => {
     fetchAdminData();
+    
   }, []);
 
   const handleToggleVerifyHospital = async (id) => {
